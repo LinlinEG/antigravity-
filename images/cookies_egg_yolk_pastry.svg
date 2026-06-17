@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#FFFDF5" />
+      <stop offset="100%" stop-color="#FEF3C7" />
+    </radialGradient>
+    <radialGradient id="egg-glaze" cx="50%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="60%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#92400E" />
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="8" flood-color="#78350F" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="30" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(100, 110)">
+    <path d="M 10,130 C 10,50 190,50 190,130 C 190,155 10,155 1,130 Z" fill="url(#egg-glaze)"/>
+    <path d="M 30,90 Q 60,60 100,60" fill="none" stroke="#FBBF24" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 40,80 Q 65,55 90,58" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+    <g fill="#1E293B">
+      <ellipse cx="100" cy="50" rx="2" ry="4" transform="rotate(15, 100, 50)"/>
+      <ellipse cx="110" cy="45" rx="2" ry="4" transform="rotate(-10, 110, 45)"/>
+      <ellipse cx="90" cy="48" rx="2" ry="4" transform="rotate(30, 90, 48)"/>
+      <ellipse cx="105" cy="58" rx="2" ry="4" transform="rotate(-25, 105, 58)"/>
+      <ellipse cx="95" cy="57" rx="2" ry="4" transform="rotate(5, 95, 57)"/>
+      <ellipse cx="82" cy="55" rx="2" ry="4" transform="rotate(-15, 82, 55)"/>
+      <ellipse cx="118" cy="52" rx="2" ry="4" transform="rotate(20, 118, 52)"/>
+      <ellipse cx="100" cy="38" rx="2" ry="4" transform="rotate(5, 100, 38)"/>
+    </g>
+  </g>
+</svg>

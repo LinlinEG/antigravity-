@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#FFF5F6" />
+      <stop offset="100%" stop-color="#FFE4E6" />
+    </radialGradient>
+    <linearGradient id="white-choco" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="60%" stop-color="#FDF6E2" />
+      <stop offset="100%" stop-color="#F4E9CD" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="3" dy="10" stdDeviation="6" flood-color="#F43F5E" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="30" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(60, 60)">
+    <rect x="50" y="50" width="180" height="180" rx="8" fill="url(#white-choco)" transform="rotate(6, 140, 140)"/>
+    
+    <g stroke="#E7D8B5" stroke-width="1.5" transform="rotate(6, 140, 140)">
+      <line x1="110" y1="50" x2="110" y2="230" />
+      <line x1="170" y1="50" x2="170" y2="230" />
+      <line x1="50" y1="110" x2="230" y2="110" />
+      <line x1="50" y1="170" x2="230" y2="170" />
+    </g>
+
+    <g fill="#BE123C" transform="rotate(6, 140, 140)">
+      <path d="M 70,70 Q 75,65 85,75 Q 90,85 80,90 Q 65,80 70,70 Z" />
+      <path d="M 130,80 Q 140,75 145,85 Q 135,100 125,90 Z" fill="#E11D48"/>
+      <path d="M 190,75 Q 200,80 195,95 Q 180,95 185,85 Z" />
+      <path d="M 85,130 Q 95,120 100,135 Q 90,150 80,140 Z" fill="#E11D48"/>
+      <path d="M 140,140 Q 155,145 150,160 Q 135,160 135,145 Z" />
+      <path d="M 195,130 Q 205,125 210,140 Q 195,150 190,135 Z" fill="#9F1239"/>
+      <path d="M 75,190 Q 80,185 90,195 Q 80,210 70,200 Z" />
+      <path d="M 130,195 Q 145,190 140,205 Q 125,215 125,200 Z" fill="#E11D48"/>
+      <path d="M 180,190 Q 195,185 190,200 Q 175,210 175,195 Z" />
+      
+      <circle cx="105" cy="95" r="2" fill="#E11D48"/>
+      <circle cx="115" cy="155" r="2.5" fill="#BE123C"/>
+      <circle cx="165" cy="70" r="1.5" fill="#9F1239"/>
+      <circle cx="170" cy="180" r="3" fill="#E11D48"/>
+      <circle cx="215" cy="185" r="2" fill="#BE123C"/>
+    </g>
+  </g>
+</svg>

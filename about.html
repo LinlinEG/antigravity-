@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>公司簡介 | Global Bites 全球零食探險家</title>
+  <meta name="description" content="了解 Global Bites 的品牌故事與核心理念。我們致力於跨越地域，將各國最高品質的職人手作點心，以最快捷、最環保的方式送達您的手中。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo-container">
+        <img class="logo-img" src="images/logo.svg" alt="Global Bites Logo">
+        <div class="logo-text">
+          <span>GLOBAL BITES</span>
+          <span class="logo-subtext">全球零食探險家</span>
+        </div>
+      </a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">首頁</a></li>
+          <li><a href="about.html" class="nav-link active">公司簡介</a></li>
+          <li><a href="cookies.html" class="nav-link">餅乾糕點</a></li>
+          <li><a href="nuts.html" class="nav-link">堅果果乾</a></li>
+          <li><a href="meat.html" class="nav-link">肉製點心</a></li>
+          <li><a href="chocolate.html" class="nav-link">巧克力</a></li>
+          <li><a href="others.html" class="nav-link">其他</a></li>
+          <li><a href="contact.html" class="nav-link">聯絡我們</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="action-btn" title="購物車">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Hero -->
+  <section class="about-hero">
+    <div class="container">
+      <div class="hero-badge" style="background-color: rgba(212, 175, 55, 0.15); border: 1px solid rgba(212, 175, 55, 0.3); color: var(--accent); margin-bottom: 1rem;">
+        OUR BRAND STORY
+      </div>
+      <h1 style="font-size: 3rem; font-weight: 800; margin-bottom: 1.5rem;">尋味全球，臻選職人心意</h1>
+      <p style="max-width: 700px; margin: 0 auto; color: rgba(248, 250, 252, 0.8); font-size: 1.1rem;">跨越萬里高空，走訪世界名產區。我們深信，每一包零食都承載著當地的風土人情與匠人對美味的執著。</p>
+    </div>
+  </section>
+
+  <main>
+    <!-- Brand Story Detail -->
+    <section class="container">
+      <div class="about-grid">
+        <div class="about-img-box">
+          <!-- Let's embed a beautiful SVG representing our dynamic map/story graphic -->
+          <svg viewBox="0 0 500 400" width="100%" height="100%" style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); border-radius: var(--border-radius-lg); box-shadow: var(--shadow-lg);">
+            <defs>
+              <linearGradient id="glow-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#D4AF37" />
+                <stop offset="100%" stop-color="#F59E0B" />
+              </linearGradient>
+            </defs>
+            <!-- Map dotted background mock -->
+            <g opacity="0.2">
+              <circle cx="100" cy="150" r="4" fill="#FFFFFF"/>
+              <circle cx="150" cy="200" r="3" fill="#FFFFFF"/>
+              <circle cx="220" cy="120" r="4.5" fill="#FFFFFF"/>
+              <circle cx="280" cy="280" r="3" fill="#FFFFFF"/>
+              <circle cx="350" cy="170" r="5" fill="#FFFFFF"/>
+              <circle cx="420" cy="220" r="4" fill="#FFFFFF"/>
+              <circle cx="80" cy="280" r="3.5" fill="#FFFFFF"/>
+              <circle cx="300" cy="90" r="3" fill="#FFFFFF"/>
+            </g>
+            <!-- Sourcing connection arcs -->
+            <path d="M 100,150 Q 250,50 350,170" fill="none" stroke="url(#glow-grad)" stroke-width="2" stroke-dasharray="5,5"/>
+            <path d="M 220,120 Q 300,180 420,220" fill="none" stroke="url(#glow-grad)" stroke-width="2"/>
+            <path d="M 150,200 Q 250,220 280,280" fill="none" stroke="url(#glow-grad)" stroke-width="1.5" stroke-dasharray="3,3"/>
+            <!-- Major offices/sourcing hubs -->
+            <g fill="#D4AF37">
+              <!-- Europe -->
+              <circle cx="100" cy="150" r="7"/>
+              <circle cx="100" cy="150" r="15" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.5"/>
+              <!-- Japan -->
+              <circle cx="350" cy="170" r="7"/>
+              <circle cx="350" cy="170" r="15" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.5"/>
+              <!-- Singapore -->
+              <circle cx="280" cy="280" r="6"/>
+              <!-- Taiwan / Sourcing center -->
+              <circle cx="420" cy="220" r="8" fill="#FFF"/>
+              <circle cx="420" cy="220" r="18" fill="none" stroke="#FFF" stroke-width="1.5" opacity="0.7"/>
+            </g>
+            <!-- Hub text labels -->
+            <text x="100" y="130" fill="#FFF" font-family="'Outfit'" font-size="12" text-anchor="middle" font-weight="600">歐洲 (比利時/法國)</text>
+            <text x="350" y="150" fill="#FFF" font-family="'Outfit'" font-size="12" text-anchor="middle" font-weight="600">東亞 (日本/韓國)</text>
+            <text x="280" y="305" fill="#FFF" font-family="'Outfit'" font-size="12" text-anchor="middle" font-weight="600">東南亞 (新加坡)</text>
+            <text x="420" y="248" fill="#D4AF37" font-family="'Outfit'" font-size="12" text-anchor="middle" font-weight="700">台灣總部</text>
+          </svg>
+          <div class="about-badge">
+            <span class="years">2018</span>
+            <span class="label">創立於台北</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-tag" style="margin-bottom: 0.5rem;">Who We Are</span>
+          <h2>跨越邊界的零食美學</h2>
+          <p>Global Bites 創立於 2018 年。創辦人團隊在環遊世界的旅行中發現，每個國家都有其代表性的特產小點，它們凝聚了當地的風土氣候、歷史故事與烘焙職人的深厚底蘊。然而，這些絕妙的美味往往因為渠道受限而難以走出當地。</p>
+          <p>因此，我們成立了「全球零食探險隊」，旨在打破地理藩籬。我們親自拜訪各國農莊與烘焙世家，嚴格把關原料來源，僅挑選符合天然無害、精湛工藝标准的頂級零食，空運直送台灣，提供給追求生活品質的饕客。</p>
+          <p>對我們而言，零食不只是消遣，更是一場餐桌上的環球冒險。我們用心挑選的 16 款核心商品，涵蓋法式浪漫、日式細緻、台式厚實與南洋熱情，保證給您最新鮮、最純粹的極致體驗。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Values -->
+    <section class="values-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Core Pillars</span>
+          <h2 class="section-title">我們的核心價值</h2>
+        </div>
+        <div class="features-grid" style="margin-top: 3rem;">
+          <div class="feature-box" style="background: white; border: 1px solid var(--border-color); color: var(--text-dark);">
+            <div class="feature-icon-wrapper" style="background: rgba(212, 175, 55, 0.15);">🔍</div>
+            <h3 style="color: var(--primary);">嚴苛的選品標準</h3>
+            <p style="color: var(--text-muted);">每一款零食皆需通過「全球零食探險隊」全體盲測，評分高於 4.5 分方可上架。我們對品質決不妥協。</p>
+          </div>
+          <div class="feature-box" style="background: white; border: 1px solid var(--border-color); color: var(--text-dark);">
+            <div class="feature-icon-wrapper" style="background: rgba(212, 175, 55, 0.15);">🤝</div>
+            <h3 style="color: var(--primary);">支持公平貿易與職人</h3>
+            <p style="color: var(--text-muted);">我們直接向世界各地的家族烘焙坊與農戶採購，支付合理報酬，協助地方手藝永續傳承。</p>
+          </div>
+          <div class="feature-box" style="background: white; border: 1px solid var(--border-color); color: var(--text-dark);">
+            <div class="feature-icon-wrapper" style="background: rgba(212, 175, 55, 0.15);">🍃</div>
+            <h3 style="color: var(--primary);">綠色包裝與運送</h3>
+            <p style="color: var(--text-muted);">全站包裝材料 90% 以上採用可降解紙盒與大豆油墨印刷，並與綠色物流夥伴合作，降低碳足跡。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo-text">GLOBAL <span>BITES</span></div>
+        <p style="font-size: 0.9rem; line-height: 1.8; margin-bottom: 1.5rem;">Global Bites 致力於搜羅全球最優質、最精緻的美味零點。我們堅持產地直飛與最嚴格的品質把關，讓您在家就能品嚐世界各地的獨特美味。</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" style="font-weight: 700;">f</a>
+          <a href="#" class="social-icon" style="font-weight: 700;">i</a>
+          <a href="#" class="social-icon" style="font-weight: 700;">y</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>商品分類</h3>
+        <ul class="footer-links">
+          <li><a href="cookies.html" class="footer-link">餅乾糕點 (Cookies & Pastries)</a></li>
+          <li><a href="nuts.html" class="footer-link">堅果果乾 (Nuts & Fruits)</a></li>
+          <li><a href="meat.html" class="footer-link">肉製點心 (Savory & Meat)</a></li>
+          <li><a href="chocolate.html" class="footer-link">頂級巧克力 (Chocolates)</a></li>
+          <li><a href="others.html" class="footer-link">其他特色零嘴 (Others)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>探索更多</h3>
+        <ul class="footer-links">
+          <li><a href="about.html" class="footer-link">關於我們</a></li>
+          <li><a href="contact.html" class="footer-link">聯絡客服</a></li>
+          <li><a href="#" class="footer-link">配送與退換貨政策</a></li>
+          <li><a href="#" class="footer-link">隱私條款</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>聯絡資訊</h3>
+        <ul class="footer-links" style="font-size: 0.9rem;">
+          <li>電話：+886 2 2345 6789</li>
+          <li>信箱：service@globalbites.com</li>
+          <li>時間：週一至週五 09:00 - 18:00</li>
+          <li>地址：台北市信義區信義路五段 7 號 88 樓</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Global Bites Co., Ltd. All Rights Reserved. 設計開發：Antigravity 期末作業</p>
+      <div class="footer-bottom-links">
+        <a href="#">使用條款</a>
+        <a href="#">免責聲明</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

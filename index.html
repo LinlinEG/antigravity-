@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Bites 林怡君全球精選零食網 | 頂級進口零嘴探險家</title>
+  <meta name="description" content="Global Bites 搜羅全球16款頂級異國零食，以最誠摯的價格，滿足您挑剔的味蕾。">
+  <meta name="keywords" content="異國零食,價格便宜,追劇必備,送禮推薦">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo-container">
+        <img class="logo-img" src="images/logo.svg" alt="Global Bites Logo">
+        <div class="logo-text">
+          <span>GLOBAL BITES</span>
+          <span class="logo-subtext">全球零食探險家</span>
+        </div>
+      </a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">首頁</a></li>
+          <li><a href="about.html" class="nav-link">公司簡介</a></li>
+          <li><a href="cookies.html" class="nav-link">餅乾糕點</a></li>
+          <li><a href="nuts.html" class="nav-link">堅果果乾</a></li>
+          <li><a href="meat.html" class="nav-link">肉製點心</a></li>
+          <li><a href="chocolate.html" class="nav-link">巧克力</a></li>
+          <li><a href="others.html" class="nav-link">其他</a></li>
+          <li><a href="contact.html" class="nav-link">聯絡我們</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="action-btn" title="購物車">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+          </svg>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span style="font-size: 1.1rem; vertical-align: middle; margin-right: 0.25rem;">✨</span> 100% 產地空運直飛
+        </div>
+        <h1 class="hero-title">搜羅全球極致美味<br>開啟舌尖上的<span>世界旅行</span></h1>
+        <p class="hero-desc">我們走遍英倫、東瀛、歐洲與南洋，只為尋找最地道的職人手作點心。從濃郁的巧克力到爽脆的烤堅果，每一口都是對美好生活的崇高致敬。</p>
+        <div class="hero-actions">
+          <a href="cookies.html" class="btn btn-primary">立即探索</a>
+          <a href="about.html" class="btn btn-secondary">關於我們</a>
+        </div>
+      </div>
+      <div class="hero-showcase">
+        <div class="showcase-bg"></div>
+        <a href="product.html?id=cookies_macarons" class="showcase-card">
+          <span class="showcase-tag">法國手工烘焙</span>
+          <img src="images/cookies_macarons.svg" alt="Macarons">
+          <div class="showcase-info">
+            <h3 class="showcase-name">法式繽紛馬卡龍禮盒</h3>
+            <div class="showcase-price">NT$ 450</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Categories Section -->
+    <section class="container" style="padding: 6rem 0 3rem 0;">
+      <div class="section-header">
+        <span class="section-tag">Explore Collections</span>
+        <h2 class="section-title">嚴選世界五大主題區</h2>
+      </div>
+      <div class="categories-grid">
+        <a href="cookies.html" class="category-card" style="background-color: #A78BFA;">
+          <div class="category-icon">🍪</div>
+          <h3>餅乾糕點</h3>
+          <p>Cookies & Pastries</p>
+        </a>
+        <a href="nuts.html" class="category-card" style="background-color: #34D399;">
+          <div class="category-icon">🥜</div>
+          <h3>堅果果乾</h3>
+          <p>Nuts & Fruits</p>
+        </a>
+        <a href="meat.html" class="category-card" style="background-color: #F87171;">
+          <div class="category-icon">🥓</div>
+          <h3>肉製點心</h3>
+          <p>Meat Snacks</p>
+        </a>
+        <a href="chocolate.html" class="category-card" style="background-color: #FB923C;">
+          <div class="category-icon">🍫</div>
+          <h3>巧克力區</h3>
+          <p>Chocolates</p>
+        </a>
+        <a href="others.html" class="category-card" style="background-color: #60A5FA;">
+          <div class="category-icon">🎁</div>
+          <h3>其他好物</h3>
+          <p>Special Selection</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section style="background-color: #f1f5f9; padding: 6rem 0;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Best Sellers</span>
+          <h2 class="section-title">本季最受歡迎商品</h2>
+        </div>
+        <div class="products-grid" id="featured-products-grid">
+          <!-- Dynamically loaded via js/main.js -->
+        </div>
+        <div style="text-align: center; margin-top: 3.5rem;">
+          <a href="cookies.html" class="btn btn-outline">瀏覽所有零食</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="features-section">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 4rem;">
+          <span class="section-tag" style="color: var(--accent);">Our Commitments</span>
+          <h2 class="section-title" style="color: white;">為什麼選擇 Global Bites？</h2>
+        </div>
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-icon-wrapper">🌍</div>
+            <h3>產地直採空運</h3>
+            <p>與世界頂級莊園及烘焙坊直接合作，全程控溫空運，鎖住絕佳口感。</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon-wrapper">🌿</div>
+            <h3>純天然無添加</h3>
+            <p>嚴選拒絕多餘化學防腐劑與色素的健康食品，給您最安心的美味。</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon-wrapper">✨</div>
+            <h3>頂級職人工藝</h3>
+            <p>每一款零嘴都蘊含了當地傳承百年的手艺，非工業流水線產品能比擬。</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon-wrapper">📦</div>
+            <h3>極致送禮包裝</h3>
+            <p>採用環保且具極高美學品味的玻璃紙與燙金硬盒包裝，送禮大氣優雅。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section style="padding: 6rem 0; text-align: center; background: radial-gradient(circle, #f8fafc 0%, #e2e8f0 100%);">
+      <div class="container" style="max-width: 650px;">
+        <h2 style="font-size: 2.2rem; margin-bottom: 1rem; color: var(--primary);">加入全球零嘴俱樂部</h2>
+        <p style="color: var(--text-muted); margin-bottom: 2.5rem;">訂閱我們的電子報，第一時間獲得新推出零嘴、限時優惠與食譜搭配資訊！新訂戶首單享 9 折優惠。</p>
+        <form style="display: flex; gap: 0.5rem; justify-content: center;" onsubmit="event.preventDefault(); alert('感謝您的訂閱！優惠券已寄出。');">
+          <input type="email" placeholder="請輸入您的 Email 地址" required style="flex: 1; max-width: 400px; padding: 0.85rem 1.25rem; border: 1px solid var(--border-color); border-radius: var(--border-radius-md); font-family: inherit; font-size: 0.95rem; outline: none; background: white;">
+          <button type="submit" class="btn btn-primary">立即訂閱</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo-text">GLOBAL <span>BITES</span></div>
+        <p style="font-size: 0.9rem; line-height: 1.8; margin-bottom: 1.5rem;">Global Bites 致力於搜羅全球最優質、最精緻的美味零點。我們堅持產地直飛與最嚴格的品質把關，讓您在家就能品嚐世界各地的獨特美味。</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" style="font-weight: 700;">f</a>
+          <a href="#" class="social-icon" style="font-weight: 700;">i</a>
+          <a href="#" class="social-icon" style="font-weight: 700;">y</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>商品分類</h3>
+        <ul class="footer-links">
+          <li><a href="cookies.html" class="footer-link">餅乾糕點 (Cookies & Pastries)</a></li>
+          <li><a href="nuts.html" class="footer-link">堅果果乾 (Nuts & Fruits)</a></li>
+          <li><a href="meat.html" class="footer-link">肉製點心 (Savory & Meat)</a></li>
+          <li><a href="chocolate.html" class="footer-link">頂級巧克力 (Chocolates)</a></li>
+          <li><a href="others.html" class="footer-link">其他特色零嘴 (Others)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>探索更多</h3>
+        <ul class="footer-links">
+          <li><a href="about.html" class="footer-link">關於我們</a></li>
+          <li><a href="contact.html" class="footer-link">聯絡客服</a></li>
+          <li><a href="#" class="footer-link">配送與退換貨政策</a></li>
+          <li><a href="#" class="footer-link">隱私條款</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>聯絡資訊</h3>
+        <ul class="footer-links" style="font-size: 0.9rem;">
+          <li>電話：+886 2 2345 6789</li>
+          <li>信箱：service@globalbites.com</li>
+          <li>時間：週一至週五 09:00 - 18:00</li>
+          <li>地址：台北市信義區信義路五段 7 號 88 樓</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Global Bites Co., Ltd. All Rights Reserved. 設計開發：Antigravity 期末作業</p>
+      <div class="footer-bottom-links">
+        <a href="#">使用條款</a>
+        <a href="#">免責聲明</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#FAF7F5" />
+      <stop offset="100%" stop-color="#E8DDD7" />
+    </radialGradient>
+    <radialGradient id="choco-ball" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#78350F" />
+      <stop offset="70%" stop-color="#451A03" />
+      <stop offset="100%" stop-color="#1C0A00" />
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="8" flood-color="#451A03" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="30" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(100, 100)">
+    <path d="M 30,130 L 40,170 L 160,170 L 170,130 Z" fill="#D4AF37" stroke="#AA7C11" stroke-width="1.5"/>
+    <path d="M 30,130 Q 100,140 170,130" fill="#AA7C11"/>
+    <line x1="50" y1="133" x2="60" y2="170" stroke="#876208" stroke-width="1"/>
+    <line x1="75" y1="135" x2="80" y2="170" stroke="#876208" stroke-width="1"/>
+    <line x1="100" y1="135" x2="100" y2="170" stroke="#876208" stroke-width="1"/>
+    <line x1="125" y1="135" x2="120" y2="170" stroke="#876208" stroke-width="1"/>
+    <line x1="150" y1="133" x2="140" y2="170" stroke="#876208" stroke-width="1"/>
+
+    <circle cx="100" cy="90" r="55" fill="url(#choco-ball)"/>
+    
+    <g fill="#F59E0B">
+      <polygon points="70,60 80,63 75,70 68,68"/>
+      <polygon points="120,50 130,55 125,62 118,58" fill="#FBBF24"/>
+      <polygon points="95,70 105,68 102,78 92,75"/>
+      <polygon points="60,95 70,92 68,102 58,100"/>
+      <polygon points="135,90 145,95 140,102 130,98" fill="#FBBF24"/>
+      <polygon points="105,100 115,98 112,108 102,105"/>
+      <polygon points="80,120 90,118 85,128 78,125"/>
+      <polygon points="120,120 130,125 125,132 118,128" fill="#FBBF24"/>
+      <circle cx="85" cy="50" r="2"/>
+      <circle cx="110" cy="60" r="2.5" fill="#FBBF24"/>
+      <circle cx="130" cy="75" r="2"/>
+      <circle cx="75" cy="85" r="3" fill="#FBBF24"/>
+      <circle cx="90" cy="92" r="2"/>
+      <circle cx="120" cy="85" r="2"/>
+      <circle cx="125" cy="105" r="3"/>
+      <circle cx="98" cy="118" r="2" fill="#FBBF24"/>
+      <circle cx="65" cy="115" r="2"/>
+    </g>
+  </g>
+</svg>

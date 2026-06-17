@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#FAF5F5" />
+      <stop offset="100%" stop-color="#E5D8D8" />
+    </radialGradient>
+    <linearGradient id="beef-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C2D12" />
+      <stop offset="100%" stop-color="#431407" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="3" dy="8" stdDeviation="6" flood-color="#431407" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="30" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(60, 60)">
+    <path d="M 60,60 C 50,120 70,180 50,240 C 65,245 80,240 85,220 C 95,170 85,120 95,70 C 80,65 70,60 60,60 Z" fill="url(#beef-grad)" transform="rotate(-15, 70, 150)"/>
+
+    <path d="M 120,40 C 100,100 130,180 110,250 C 130,255 150,250 155,230 C 165,170 145,110 160,50 C 145,45 130,40 120,40 Z" fill="url(#beef-grad)"/>
+    <path d="M 125,50 Q 130,120 120,200" fill="none" stroke="#9A3412" stroke-width="1.5" opacity="0.6"/>
+    <path d="M 135,60 Q 140,150 135,230" fill="none" stroke="#9A3412" stroke-width="1.5" opacity="0.6"/>
+    <path d="M 145,55 Q 145,110 150,180" fill="none" stroke="#9A3412" stroke-width="1" opacity="0.4"/>
+
+    <path d="M 180,70 C 170,130 190,190 170,250 C 185,255 200,250 205,230 C 215,180 205,130 215,80 C 200,75 190,70 180,70 Z" fill="url(#beef-grad)" transform="rotate(12, 190, 160)"/>
+
+    <g fill="#DC2626">
+      <rect x="125" y="80" width="3" height="6" rx="1" transform="rotate(30, 125, 80)"/>
+      <rect x="140" y="120" width="3" height="6" rx="1" transform="rotate(-45, 140, 120)"/>
+      <rect x="130" y="160" width="3" height="6" rx="1" transform="rotate(15, 130, 160)"/>
+      <rect x="145" y="190" width="3" height="6" rx="1" transform="rotate(60, 145, 190)"/>
+      <circle cx="120" cy="100" r="2" fill="#1E293B"/>
+      <circle cx="150" cy="140" r="2" fill="#1E293B"/>
+      <circle cx="125" cy="180" r="2" fill="#1E293B"/>
+      <circle cx="138" cy="215" r="2" fill="#1E293B"/>
+    </g>
+  </g>
+</svg>
